@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - My Blog</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>My Blog</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="create-blog.html">Create Blog</a>
+            <a href="login.html">Logout</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="dashboard">
+
+            <h2>Welcome to Your Dashboard</h2>
+
+            <p class="dashboard-text">
+                Manage your blogs from here.
+            </p>
+
+
+            <div class="dashboard-actions">
+
+                <div class="dashboard-card">
+
+                    <h3>Create a Blog</h3>
+
+                    <p>
+                        Write and publish a new blog post.
+                    </p>
+
+                    <a href="create-blog.html">
+                        <button>Create Blog</button>
+                    </a>
+
+                </div>
+
+
+                <div class="dashboard-card">
+
+                    <h3>My Blogs</h3>
+
+                    <p>
+                        View and manage your published blogs.
+                    </p>
+
+                    <button id="viewBlogsButton">
+                        View Blogs
+                    </button>
+
+                </div>
+
+
+                <div class="dashboard-card">
+
+                    <h3>Account</h3>
+
+                    <p>
+                        You are logged in to your account.
+                    </p>
+
+                    <button id="logoutButton">
+                        Logout
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <section class="my-blogs">
+
+                <h2>My Recent Blogs</h2>
+
+                <div id="myBlogsContainer">
+
+                    <p>No blogs created yet.</p>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>© 2026 My Blog. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
